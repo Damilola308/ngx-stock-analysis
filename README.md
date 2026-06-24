@@ -102,5 +102,5 @@ This project is for educational and portfolio purposes only. It does not constit
 ## 👤 Author
 
 **Opeyemi Ogunbona** — Junior Data Scientist  
-[LinkedIn](https://www.linkedin.com/in/opeyemi-ogunbona-29a45a231/) · [GitHub](https://github.com/Damilola308-data)
+[LinkedIn](https://www.linkedin.com/in/opeyemi-ogunbona-29a45a231/) · [GitHub](https://github.com/Damilola308)
 
